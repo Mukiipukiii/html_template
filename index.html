@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" href="https://public-frontend-cos.metadl.com/mgx/img/favicon.png" type="image/png">
+    <title>Jude - Portfolio</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'red-primary': '#DC2626',
+                        'red-secondary': '#EF4444',
+                        'red-light': '#FEE2E2',
+                    }
+                }
+            }
+        }
+    </script>
+    <link rel="stylesheet" href="./style.css">
+</head>
+
+<body class="bg-white min-h-screen">
+    <!-- Hero Section -->
+    <section class="relative min-h-screen flex items-center justify-center overflow-hidden">
+        <!-- Background Pattern -->
+        <div class="absolute inset-0 bg-gradient-to-br from-red-50 to-white">
+            <div class="absolute inset-0 bg-grid-pattern opacity-5"></div>
+        </div>
+        
+        <!-- Floating Elements -->
+        <div class="absolute top-20 left-10 w-20 h-20 bg-red-primary rounded-full opacity-20 animate-float"></div>
+        <div class="absolute top-40 right-20 w-16 h-16 bg-red-secondary rounded-full opacity-30 animate-float-delayed"></div>
+        <div class="absolute bottom-32 left-1/4 w-12 h-12 bg-red-primary rounded-full opacity-25 animate-float-slow"></div>
+        
+        <!-- Main Content -->
+        <div class="relative z-10 text-center px-6 max-w-4xl mx-auto">
+            <!-- Name Display -->
+            <div class="mb-8">
+                <h1 class="text-8xl md:text-9xl font-black text-red-primary mb-4 tracking-tight animate-fade-in-up">
+                    JUDE
+                </h1>
+                <div class="w-32 h-1 bg-red-primary mx-auto animate-expand"></div>
+            </div>
+            
+            <!-- Subtitle -->
+            <div class="mb-12 animate-fade-in-up-delayed">
+                <p class="text-2xl md:text-3xl text-gray-800 font-light mb-4">
+                    Creative Developer & Designer
+                </p>
+                <p class="text-lg md:text-xl text-gray-600 max-w-2xl mx-auto leading-relaxed">
+                    Crafting digital experiences that blend innovation with elegance. 
+                    Passionate about creating solutions that make a difference.
+                </p>
+            </div>
+            
+            <!-- CTA Button -->
+            <div class="animate-fade-in-up-slow">
+                <button id="projectsBtn" class="group relative inline-flex items-center justify-center px-12 py-4 text-lg font-semibold text-white bg-red-primary rounded-full overflow-hidden transition-all duration-300 hover:scale-105 hover:shadow-2xl hover:shadow-red-primary/25 active:scale-95">
+                    <span class="relative z-10 flex items-center">
+                        View My Projects
+                        <svg class="ml-3 w-5 h-5 transition-transform duration-300 group-hover:translate-x-1" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3"></path>
+                        </svg>
+                    </span>
+                    <div class="absolute inset-0 bg-red-secondary transform scale-x-0 group-hover:scale-x-100 transition-transform duration-300 origin-left"></div>
+                </button>
+            </div>
+            
+            <!-- Scroll Indicator -->
+            <div class="absolute bottom-8 left-1/2 transform -translate-x-1/2 animate-bounce">
+                <div class="w-6 h-10 border-2 border-red-primary rounded-full flex justify-center">
+                    <div class="w-1 h-3 bg-red-primary rounded-full mt-2 animate-pulse"></div>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Side Decorations -->
+        <div class="absolute left-0 top-1/2 transform -translate-y-1/2 w-2 h-32 bg-red-primary opacity-60"></div>
+        <div class="absolute right-0 top-1/2 transform -translate-y-1/2 w-2 h-32 bg-red-primary opacity-60"></div>
+    </section>
+
+    <script type="module" src="./script.js"></script>
+</body>
+
+</html>
